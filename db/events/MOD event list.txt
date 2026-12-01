@@ -151,7 +151,7 @@
 # 1400000102 CHI - Constitution Draft (1936) 
 # 1400000103 CHI - Constitutional Discussion (Political Consultative Assembly) 
 # 1400000104 CHI - Widespread Protests (1936) #Seven Gentlemen Incident(1936)
-# 1400000105 
+# 1400000105 CHI - Fate of the Communist #
 # 1400000106 
 # 1400000107 
 # 1400000108 
@@ -260,7 +260,7 @@
 # 1400001506 CHC - Fate of the Democratic Opposition 
 # 1400001507 CHC - Changjiang Bureau Established - Central Politburo Conference 
 # 1400001508 CHC - Demand Another Politburo Meeting 
-# 1400001509 CHC - 6th Plenum of the 6th CCP Central Committee 
+# 1400001509 CHC - 6th Plenum of the 6th Central Committee 
 # 1400001510 CHC - Direction of United Front 
 # 1400001511 CHC - Fate of the Changjiang Bureau 
 # 1400001512 CHC - Enlarged Central Politburo Conference (1941) 
@@ -413,7 +413,7 @@
 # 1400003002 SOV - Soviet–Japanese Neutrality Pact 
 # 1400003003 USA - End of Treaty of Commerce 
 # 1400003004 JAP - End of Treaty of Commerce 
-# 1400003005 USA - Hull Note 
+# 1400003005 USA - Hull Note - Dictate ultimatum to Japan
 # 1400003006 JAP - Hull Note 
 # 1400003007 JAP - Withdraw From League of Nations - WiF event
 # 1400003008 JAP - Negotiations with China #
@@ -674,7 +674,7 @@
 # 1400007529 MEN - Integration of local governments 
 # 1400007530 MEN - Securing Outer Mongolia - What if?
 # 1400007531 JAP - End of the Adventure in Manchuria
-# 1400007532 JAP - North China's collaborators 
+# 1400007532 JAP - Collaborators in North China 
 # 1400007533 UCS - Establish of Collaboration government 
 # 1400007534 JAP - Collaboration with Wang Jingwei 
 # 1400007535 U87 - Establish of Collaboration government 
@@ -691,7 +691,7 @@
 # 1400007546 U87 - National Congress of the Kuomintang (Post-war) 
 # 1400007547 U87 - Return of Concessions
 # 1400007548 U87 - Fate of Democratic Opposition Parties 
-# 1400007549 
+# 1400007549 MAN - Completion of Fengman Dam 
 # 1400007550 JAP Kirin Province Subjugation (from Vanilla event)
 # 1400007551 JAP Campaign against the Anti-Japanese United Army (from Vanilla event)
 # 1400007552 JAP Second Campaign against the Anti-Japanese United Army (From Vanilla event)
@@ -757,6 +757,7 @@
 # 1400009100 CHI - Li Liejun (1946) 
 # 1400009101 CHI - Jiang Baili (1938) 
 # 1400009102 CHI - Chen Youren (1944) 
+
 # 1400009104 CHI - Chen Guofu (1951) 
 # 1400009105 CHI - Wang Jingwei (1944) 
 # 1400009106 CHI - Ju Zheng (1951) 
@@ -773,7 +774,7 @@
 
 # 1400009250 KOR - Yeo Un-hyong (1947? - OTL) - Assassinated 
 # 1400009251 KOR - Jang Deok-su (1947? - OTL) - Assassinated #
-# 1400009251 KOR - Kim Gu (1949? - OTL) - Assassinated #
+# 1400009252 KOR - Kim Gu (1949? - OTL) - Assassinated #
 
 #KIA list
 # 1400009400 CHI - Sa Shijun (1938 - KIA) (by JAP) #
@@ -783,12 +784,12 @@
 # 1400009404 CHC - Long Wenguang (1933 - KIA) (by CHI) #
 
 #Accidental, Suspicious Deaths
-# 1400009404 CHC - Gao Gang (1954? - OTL) #
 # 1400009405 CHC - Ye Ting, Qin Bangxian, Deng Yuanzhao(Deng Fa) (1946? - OTL) - plane crash #
 # 1400009406 CHI - Feng Yuxiang (1948? - OTL) #
 # 1400009407 JAP - Nakano Seigo (1943?) #
 # 1400009408 CHI - Dai Li (1946? - OTL) #
 # 1400009409 JAP - Konoe Fumimaro (Occupation of Japan) #
+# 1400009410 CHC - Gao Gang (1954? - OTL) #
 
 ### 1400009501 - 1400010000 USA event - incomplete contents, election event rework
 # 1400009501 USA - 1936 Democratic National Convention #
@@ -820,7 +821,7 @@
 # 1400009527 USA - Withdraw from the Occupied Territory #
 # 1400009528 USA - Emergency Relief Appropriation Act - 2nd New Deal #
 # 1400009529 USA - Works Progress Administration (not PWA) - 2nd New Deal #
-# 1400009530  
+# 1400009530 
 # 1400009531 
 # 1400009532 
 # 1400009533 

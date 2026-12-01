@@ -5377,8 +5377,8 @@ event = {
 	id = 1400001505
 	random = no
 	country = CHC
-	name = "Central Politburo Conference" #Central Politburo Conference (中国共产党第六届中央委员会第六次全体会议)
-	desc = ""
+	name = "Central Politburo Conference" #Central Politburo Conference 
+	desc = "EVT_1400001505_DESC"
 	style = 2
 	picture = "ccip_craf"
 
@@ -5470,7 +5470,6 @@ event = {
 
 	trigger = {	
 		event = 1400001507
-		exists = CHC
 	}
 
     date = { day = 1 month = september year = 1938 }
@@ -5489,7 +5488,7 @@ event = {
 	random = no
 	country = CHC
 
-	name = "6th Plenum of the 6th Central Committee"
+	name = "6th Plenum of the 6th Central Committee" #中国共产党第六届中央委员会第六次全体会议
 	desc = "EVT_1400001509_DESC"
 	style = 2
 	picture = "news_paper"
@@ -5953,7 +5952,6 @@ event = {
 
 	name = "Infiltration in North China"
 	desc = "EVT_1400001901_DESC"
-	decision_desc = ""
 	style = 2
 	picture = "chinese_communist_partisans"
 	decision_picture = "decision_grand_offensive3"
@@ -6016,7 +6014,8 @@ event = {
 	}
 
 	name = "Infiltration into Western Shanxi"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = "decision_1400001902_desc"
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6044,7 +6043,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6113,7 +6112,8 @@ event = {
 	}
 
 	name = "Infiltration into Eastern Shanxi"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6141,7 +6141,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6213,7 +6213,8 @@ event = {
 	}
 
 	name = "Infiltration into Baoding"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6241,7 +6242,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6317,7 +6318,8 @@ event = {
 	}
 
 	name = "Infiltration into Pingyuan"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6345,7 +6347,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6418,7 +6420,8 @@ event = {
 	}
 
 	name = "Infiltration into Hebei"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6446,7 +6449,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6530,7 +6533,8 @@ event = {
 	}
 
 	name = "Infiltration into Jinan"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6558,7 +6562,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6640,7 +6644,8 @@ event = {
 	}
 
 	name = "Infiltration into Western Shandong"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6668,7 +6673,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6750,7 +6755,8 @@ event = {
 	}
 
 	name = "Infiltration into Eastern Shandong"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6778,7 +6784,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6866,7 +6872,8 @@ event = {
 	}
 
 	name = "Infiltration into Xuzhou"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -6894,7 +6901,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -6975,7 +6982,8 @@ event = {
 	}
 
 	name = "Infiltration into Inner Mongolia"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -7003,7 +7011,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -7085,7 +7093,8 @@ event = {
 	}
 
 	name = "Infiltration into Jiangsu"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -7113,7 +7122,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -7180,7 +7189,8 @@ event = {
 	}
 
 	name = "Infiltration into Nantong"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -7208,7 +7218,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -7274,7 +7284,8 @@ event = {
 	}
 
 	name = "Infiltration into Northern Anhui"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -7302,7 +7313,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -7386,7 +7397,8 @@ event = {
 }
 
 	name = "Infiltration into Jehol"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_DESC"
+	decision_desc = ""
 	style = 2
 	picture = "Chinese Dug-in"
 	decision_picture = "decision_Eighth_Route"
@@ -7414,7 +7426,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -7505,7 +7517,7 @@ event = {
 	one_action = yes
 
 	name = "Operational Results"
-	desc = ""
+	desc = "EVT_CHC_Infiltration_Results_DESC"
 	style = 2
 	picture = "ccip_militia"
 
@@ -8530,7 +8542,7 @@ event = {
 	trigger = { NOT = { ispuppet = JAP lost_national = { country = JAP value = 10 } } }
 
 	name = "2600th Anniversary Celebrations of the Japanese Empire"
-	desc = ""
+	desc = "EVT_1400002029_desc"
 	style = 2
 	picture = "2600_Anniversary"
 
@@ -8577,7 +8589,7 @@ event = {
 	}
 
 	name = "New Order Movement"
-	desc = ""
+	desc = "EVT_1400002030_desc"
 	style = 2
 	picture = "Taiseiyokusankai"
 	decision_picture = "decision_anticominternpact"
@@ -8609,7 +8621,7 @@ event = {
 	}
 	
 	name = "Foundation of Taisei Yokusankai" #Imperial Rule Assistance Association(大政翼贊會, Taisei Yokusankai)
-	desc = ""
+	desc = "EVT_1400002031_desc"
 	style = 2
 	picture = "New Order Movement"
 	
@@ -8683,7 +8695,7 @@ event = {
 	}
 
 	name = "The Cabinet Resigns" 
-	desc = ""
+	desc = "EVT_1400002032_desc"
 	
 
     date = { day = 0 month = january year = 1933 }
@@ -8703,7 +8715,7 @@ event = {
 	country = JAP
 	
 	name = "The Cabinet Resigns"
-	desc = ""
+	desc = "EVT_1400002033_desc"
 	style = 0
 	picture = "news_paper"
 
@@ -8768,7 +8780,7 @@ event = {
 	country = JAP
 
 	name = "Kodoha coup fail"
-	desc = ""
+	desc = "EVT_1400002034_desc"
 	style = 2
 	picture = "Kodoha_fail"
 
@@ -8789,7 +8801,7 @@ event = {
 	country = JAP
 	
 	name = "The Cabinet Resigns"
-	desc = ""
+	desc = "EVT_1400002035_desc"
 	style = 0
 	picture = "news_paper"
 
@@ -8881,7 +8893,7 @@ event = {
 	picture = "news_paper"
 
 	name = "New Cabinet Government" #Suzuki or Hata
-	desc = ""
+	desc = "EVT_1400002036_desc"
 
 	action_a = {
 		ai_chance = 100
@@ -8922,7 +8934,7 @@ event = {
 	}
 
 	name = "Land Reform Policy"
-	desc = ""
+	desc = "EVT_1400002037_desc"
 	style = 2
 	picture = "eastasia_agriculture"
 
@@ -8945,7 +8957,7 @@ event = {
 	country = JAP
 
 	name = "Completion of the Initial Phase of the Land Reform"
-	desc = ""
+	desc = "EVT_1400002038_desc"
 	style = 2
 	picture = "eastasia_agriculture"
 
@@ -8978,7 +8990,7 @@ event = {
 	country = JAP
 
 	name = "Completion of the Land Reform"
-	desc = ""
+	desc = "EVT_1400002039_desc"
 	style = 2
 	picture = "eastasia_agriculture"
 
@@ -9022,7 +9034,7 @@ event = {
     deathdate = { day = 29 month = december year = 1963 }
 	
 	name = "Reorganising the National Economy"
-	desc = ""
+	desc = "EVT_1400002040_desc"
 	style = 2
 	picture = "ekonomija"
 
@@ -9078,7 +9090,7 @@ event = {
     deathdate = { day = 29 month = december year = 1963 }
 
 	name = "ELECTION_TITLE" #1937 election
-	desc = ""
+	desc = "EVT_1400002041_desc"
 	picture = "Japanese Parliament" 
 
 	action = {
@@ -9127,12 +9139,12 @@ event = {
     deathdate = { day = 29 month = december year = 1963 }
 
 	name = "ELECTION_TITLE" #Yokusankai or New Party path
-	desc = ""
+	desc = "EVT_1400002042_desc"
 	picture = "Japanese Parliament" 
 
 	action = {
 		name = "This will help the Government"
-		command = { type = dissent value = -2.5 }
+		command = { type = dissent value = -4 }
 	}
 }
 
@@ -9150,7 +9162,7 @@ event = {
 	}
 
 	name = "Directing Industrial Policy"	
-	desc = ""
+	desc = "EVT_1400002043_desc"
 	picture = "ekonomija"
 
     date = { day = 0 month = january year = 1933 }
@@ -9185,7 +9197,7 @@ event = {
 	style = 2
 
 	name = "Implementation of Economic Plan"	
-	desc = ""	
+	desc = "EVT_1400002044_desc"	
 	picture = "ekonomija"
 
 	action = {
@@ -9205,8 +9217,8 @@ event = {
 	country = JAP
 	style = 2
 
-	name = "Direction of the Wartime Economy"	
-	desc = ""	
+	name = "Wartime Policy and Economic Planning"	
+	desc = "EVT_1400002045_desc"	
 	picture = "ekonomija"
 
 	action = {
@@ -9234,7 +9246,7 @@ event = {
 	style = 2
 
 	name = "The Great Drought"  #The Great Drought of 1939
-	desc = ""  
+	desc = "EVT_1400002046_desc"  
 	picture = "news_paper"
 
 	date = { day = 1 month = june year = 1939 }
@@ -9279,10 +9291,9 @@ event = {
 	}
 
 	name = "The Nationalisation of Heavy Industry"
-	desc = ""
+	desc = "EVT_1400002047_desc"
 	style = 2
 	picture = "industrial_association"
-	decision_desc = ""
 
 	date = { day = 0 month = january year = 1933 }
 	offset = 5
@@ -9308,7 +9319,7 @@ event = {
 	country = JAP
 
 	name = "Fate of Zaibatsu"
-	desc = ""
+	desc = "EVT_1400002048_desc"
 	style = 2
 	picture = "zaibatsu"
 
@@ -9397,7 +9408,7 @@ event = {
 	style = 2
 
 	name = "Direction of Fiscal policy"	
-	desc = ""	
+	desc = "EVT_1400002049_desc"	
 	picture = "money_devaluation"
 
 	action = {
@@ -9448,7 +9459,7 @@ event = {
 	}
 
 	name = "Japanification of Foreign Subsidiaries"
-	desc = ""
+	desc = "EVT_1400002050_desc"
 	style = 2
 	picture = "industrial_association"
 
@@ -9472,7 +9483,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Production Capacity Expansion Plan" 
-	desc = ""
+	desc = "EVT_1400002052_desc"
 	style = 2
 	picture = "industrial_association"
 
@@ -9544,11 +9555,10 @@ event = {
 	}
 
 	name = "Proposed Neutral Treaty with Soviet"
-	desc = ""
+	desc = "EVT_1400003001_desc"
 	style = 2
 	picture = "diplomatic_campaign"
 	decision_picture = "decision_diplomatic_campaign"
-	decision_desc = ""
 
 	date = { day = 0 month = january year = 1941 }
 	offset = 5
@@ -9568,7 +9578,7 @@ event = {
 	country = SOV
 
 	name = "Soviet Japanese Neutrality Pact"
-	desc = ""
+	desc = "EVT_1400003002_desc"
 	style = 2
 	picture = "diplomatic_campaign"
 
@@ -9593,7 +9603,7 @@ event = {
 	random = no
 	country = USA
 	name = "End of Treaty of Commerce" #Treaty of Commerce and Navigation Between the U.S. and Japan (1899-1940)
-	desc = ""
+	desc = "EVT_1400003003_desc"
 	style = 2
 	picture = "diplomatic_campaign"
 
@@ -9636,7 +9646,7 @@ event = {
 	country = JAP
 	style = 2
 	name = "End of Treaty of Commerce"
-	desc = ""
+	desc = "EVT_1400003004_desc"
 	picture = "diplomatic_campaign"
 	
 	action = {
@@ -9652,7 +9662,8 @@ event = {
 	random = no
 	country = USA
 	name = "3701name" #Dictate ultimatum to Japan
-	desc = ""
+	desc = "EVT_1400003005_desc"
+	decision_desc = "decision_1400003005_desc"
 	style = 2
 	picture = "diplomatic_campaign"
 
@@ -9699,7 +9710,7 @@ event = {
 	save_date = yes
 
 	name = "Hull Note"
-	desc = ""
+	desc = "EVT_1400003006_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -9723,7 +9734,7 @@ event = {
 	offset = 30
 	deathdate = { day = 29 month = december year = 1935 }
 	name = 2003140name
-	desc = ""
+	desc = "EVT_1400003007_desc"
 	style = 2
 	picture = "League_of_Nations"
 	decision_picture = "decision_league_of_nations"
@@ -9751,7 +9762,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Replace the Cabinet" #Shigemitsu
-	desc = "To cope for the aftermath of the war, it was decided to replace the existing wartime cabinet" 
+	desc = "EVT_1400003751_desc" 
 	style = 2
 	picture = "Kokyo"
 
@@ -9799,7 +9810,7 @@ event = {
 	country = JAP
 
 	name = "New Cabinet Government"
-	desc = ""
+	desc = "EVT_1400003752_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -9824,7 +9835,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Direction of Greater East Asian policy" 
-	desc = "" 
+	desc = "EVT_1400003753_desc" 
 	style = 2
 	picture = "diplomatic_campaign"
 
@@ -9876,7 +9887,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Relaxation of Economic control" 
-	desc = "" 
+	desc = "EVT_1400003754_desc" 
 	style = 2
 	picture = "industrial_association"
 
@@ -9901,7 +9912,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Discussion of Social control" 
-	desc = "" 
+	desc = "EVT_1400003755_desc" 
 	style = 2
 	picture = "Japan_conscription"
 
@@ -9925,7 +9936,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Fate of the National Mobilization law" 
-	desc = "" 
+	desc = "EVT_1400003756_desc" 
 	style = 2
 	picture = "Japanese Parliament"
 
@@ -9959,9 +9970,9 @@ event = {
 	random = no
 	country = JAP
 	name = "Instability in the Cabinet" 
-	desc = "" 
+	desc = "EVT_1400003757_desc" 
 	style = 2
-	picture = ""
+	picture = "news_paper"
 
 	trigger = {	
 	event = 1400003753
@@ -9988,7 +9999,7 @@ event = {
 	random = no
 	country = JAP
 	name = "General Election and Appointment of Prime Ministert" 
-	desc = "" 
+	desc = "EVT_1400003758_desc" 
 	style = 2
 	picture = "Japanese Parliament"
 
@@ -10065,7 +10076,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Aftermath of Wartime Economy"
-	desc = ""
+	desc = "EVT_1400003759_desc"
 	style = 2
 	picture = "Unemployment_rate"
 
@@ -10109,7 +10120,7 @@ event = {
 	picture = "Kokyo"
 
 	name = "Establishment of Transitional Cabinet"
-	desc = ""
+	desc = "EVT_1400004501_desc"
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -10146,7 +10157,7 @@ event = {
 	picture = "news_paper"
 
 	name = "Replace the Cabinet" #Shidehara or Yoshida
-	desc = ""
+	desc = "EVT_1400004502_desc"
 	
 	action = {
 		name = ACTION_NAME_OK
@@ -10186,7 +10197,7 @@ event = {
 	}
 
 	name = "ELECTION_TITLE" #occupied situation
-	desc = ""
+	desc = "EVT_1400004503_desc"
 	style = 0
 
 	picture = "Japanese Parliament"
@@ -10212,7 +10223,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Constitutional Discussion"
-	desc = ""
+	desc = "EVT_1400004504_desc"
 	style = 2
 	picture = "Meiji_Constitution"
 
@@ -10244,7 +10255,7 @@ event = {
 	random = no
 	country = JAP.
 	name = "Japan's New constitution"
-	desc = ""
+	desc = "EVT_1400004505_desc"
 	style = 2
 	picture = "japanese_new_constitution"
 	
@@ -10263,7 +10274,7 @@ event = {
 	random = no
 	country = JAP
 	name = "White purge"
-	desc = ""
+	desc = "EVT_1400004506_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -10320,7 +10331,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Tokyo War Crimes Tribunal" #International Military Tribunal for the Far East
-	desc = ""
+	desc = "EVT_1400004507_desc"
 	style = 2
 	picture = "Tokyo_Trial"
 
@@ -10394,7 +10405,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Collapse of Economic sphere"
-	desc = ""
+	desc = "EVT_1400004508_desc"
 	style = 2
 	picture = "Unemployment_rate"
 
@@ -10449,7 +10460,7 @@ event = {
 	}
 
 	name = "Economic Reconstruction policy"
-	desc = ""
+	desc = "EVT_1400004509_desc"
 	style = 2
 	picture = "economic_development"
 	decision_picture = "decision_new_deal"
@@ -10471,7 +10482,7 @@ event = {
 	random = no
 	country = JAP
 	name = "End of Purge of Public Officials"
-	desc = ""
+	desc = "EVT_1400004510_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -10526,7 +10537,7 @@ event = {
 	}
 
 	name = "ELECTION_TITLE" #unoccupied situation
-	desc = ""
+	desc = "EVT_1400004511_desc"
 	style = 0
 
 	picture = "Japanese Parliament"
@@ -10580,7 +10591,7 @@ event = {
 	country = JAP
 
 	name = "New Cabinet Government" #Yoshida
-	desc = ""
+	desc = "EVT_1400004512_desc"
 	style = 2
 	picture = "Japanese Parliament"
 
@@ -10606,7 +10617,7 @@ event = {
 	country = JAP
 
 	name = "Appointment of Prime Minister"
-	desc = ""
+	desc = "EVT_1400004513_desc"
 	style = 2
 	picture = "Japanese Parliament"
 
@@ -10653,7 +10664,7 @@ event = {
 	random = no
 	country = JAP
 	name = "Corporate Reform"
-	desc = ""
+	desc = "EVT_1400004514_desc"
 	style = 2
 	picture = "Japanese Corporate reform"
 
@@ -10870,7 +10881,7 @@ event = {
    # Triggered by FRA 2002010
 
 	name = "Darlan-Kato Agreements"
-	desc = "EVT_1400005507_DESC"
+	desc = "EVT_1400005508_DESC"
 	picture = "Japan_Occupation"
 	style = 2
 
@@ -11173,7 +11184,7 @@ event = {
 	}
 	
 	name = "Invade Indochina"
-	desc = ""
+	desc = "EVT_1400005517_desc"
 	style = 2
 	picture = "Thai_military"
 	decision_picture = "decision_indochina"
@@ -11203,7 +11214,7 @@ event = {
 	}
 	
 	name = "Victory against French"
-	desc = ""
+	desc = "EVT_1400005518_desc"
 	style = 2
 	picture = "ccip_indochina"
 
@@ -11252,7 +11263,7 @@ event = {
 	}
    
 	name = "Arbitration on Indochina"
-	desc = ""
+	desc = "EVT_1400005519_desc"
 	style = 2
 	picture = "Thai_military"
 
@@ -11277,7 +11288,7 @@ event = {
 	country = SIA
 	
 	name = "Japan Enforces Ceasefire"
-	desc = ""
+	desc = "EVT_1400005520_desc"
 	picture = "Japan_Occupation"
 	style = 2
 	
@@ -11309,7 +11320,7 @@ event = {
 	country = JAP
 	
 	name = "Thailand Refuses!"
-	desc = ""
+	desc = "EVT_1400005522_desc"
 	picture = "Japan_Occupation"
 	style = 2
 	
@@ -11333,7 +11344,7 @@ event = {
 	}
 	
 	name = "Victory against Thailand"
-	desc = ""
+	desc = "EVT_1400005523_desc"
 	style = 2
 	picture = "ccip_indochina"
 
@@ -11354,7 +11365,7 @@ event = {
 	country = SIA
 	
 	name = "Defeat!"
-	desc = ""
+	desc = "EVT_1400005524_desc"
 	picture = "ccip_indochina"
 	style = 2
 	
@@ -11437,7 +11448,7 @@ event = {
 	country = CMB
 
 	name = "EVT_120_NAME"
-	desc = "EVT_1400005528_desc"
+	desc = "EVT_1400005527_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -12505,7 +12516,7 @@ event = {
 	picture = "KOR_General Government"
 
 	name = "Establishment of Interim government" #USA, Allied support
-	desc = ""
+	desc = "EVT_1400006013_desc"
 	
 	action = {
 	ai_chance = 100
@@ -12542,7 +12553,7 @@ event = {
 	random = no
 	country = KOR
 	name = "Immediate Policies of the Provisional Government" #임시정부의 당면정책과 국내동포에 고하는 성명 - https://db.history.go.kr/diachronic/level.do?levelId=kn_108_0090_0040_0020
-	desc = ""
+	desc = "EVT_1400006031_desc"
 	style = 2
 	picture = "KOR_provisional government"
 
@@ -12563,7 +12574,7 @@ event = {
 	random = no
 	country = KOR
 	name = "National Leaders Conference" 
-	desc = ""
+	desc = "EVT_1400006032_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -12599,7 +12610,7 @@ event = {
 	random = no
 	country = KOR
 	name = "Cooperation with CPKI" 
-	desc = ""
+	desc = "EVT_1400006033_desc"
 	style = 2
 	picture = "KOR_CPKI"
 
@@ -12638,7 +12649,7 @@ event = {
 	random = no
 	country = KOR
 	name = "Direction of the Government" 
-	desc = ""
+	desc = "EVT_1400006034_desc"
 	style = 2
 	picture = "politics1"
 
@@ -12677,7 +12688,7 @@ event = {
 	random = no
 	country = KOR
 	name = "Convening of the Provisional National Assembly" 
-	desc = ""
+	desc = "EVT_1400006035_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -12713,7 +12724,7 @@ event = {
 	random = no
 	country = KOR
 	name = "Declaration of Transitional Government" 
-	desc = ""
+	desc = "EVT_1400006036_desc"
 	style = 2
 	picture = "KOR_Government Composition"
 
@@ -12886,7 +12897,7 @@ event = {
 	persistent = yes
 
 	name = "Tibet's Autonomous Demands"
-	desc = ""
+	desc = "EVT_1400007001_desc"
 	style = 2
 	picture = "tibet"
 
@@ -12914,7 +12925,7 @@ event = {
 	persistent = yes
 
 	name = "Autonomy of Tibet"
-	desc = ""
+	desc = "EVT_1400007002_desc"
 	style = 2
 	picture = "tibet"
 
@@ -12961,7 +12972,7 @@ event = {
 	deathdate = { day = 25 month = february year = 1944 }
 	
 	name = "Application of McMahon Line" 
-	desc = ""
+	desc = "EVT_1400007003_desc"
 	style = 2
 	picture = "tibet"
 	action = {
@@ -12981,7 +12992,7 @@ event = {
 	country = TIB
 
 	name = "Application of McMahon Line"
-	desc = ""
+	desc = "EVT_1400007004_desc"
 	style = 2
 	picture = "tibet"
 
@@ -13304,7 +13315,7 @@ event = {
      style = 2
 
      name = "Manchuria Development Plan"
-     desc = ""
+     desc = "EVT_1400007502_desc"
      picture = "South_Manchuria_Railway"
 
 	action_a = {
@@ -13448,7 +13459,7 @@ event = {
 	deathdate = { day = 29 month = december year = 1963 }
 	
      name = "Expansion of the South Manchuria Railway"
-     desc = ""
+     desc = "EVT_1400007507_desc"
 	picture = "South_Manchuria_Railway"
 	style = 2
 	
@@ -13471,7 +13482,7 @@ event = {
      style = 2
 
      name = "Expansion of the South Manchuria Railway"
-     desc = ""
+     desc = "EVT_1400007508_desc"
 	picture = "South_Manchuria_Railway"
 
      action_a = {
@@ -13837,7 +13848,7 @@ event = {
 	deathdate = { day = 29 month = december year = 1966 }
 	
 	name = "Completion of Fengman Dam"
-	desc = ""
+	desc = "EVT_1400007521_desc"
 	picture = "invest_infrastructures"
 	style = 2
 	
@@ -13845,29 +13856,11 @@ event = {
          name = "Hao"
 		 ai_chance = 100
          command = { trigger = { ai = no } type = money value = -100 }
-         command = { trigger = { control = { province = 1207 data = MAN } } type = trigger which = 1400000121 }
+         command = { trigger = { control = { province = 1207 data = MAN } } type = trigger which = 1400007549 }
          command = { trigger = { control = { province = 1207 data = JAP } } type = add_prov_resource which = 1207 value = 10 where = energy }
          command = { trigger = { control = { province = 1207 data = JAP } } type = construct which = ic where = 1207 value = 1 }
 	}
 }
-
-event = {
-	id = 1400000121
-	random = no
-	country = MAN
-	style = 2
-
-	name = "Completion of Fengman Dam"
-	desc = ""
-	picture = "invest_infrastructures"
-
-     action_a = {
-         name = "Hao"
-		command = { type = add_prov_resource which = 1207 value = 10 where = energy }
-		command = { type = construct which = ic where = 1207 value = 1 }
-     }
- }
-
 
  event = {
 	id = 1400007522
@@ -13883,7 +13876,7 @@ event = {
 }
 
 	name = "Completion of Supung Dam"
-	desc = ""
+	desc = "EVT_1400007522_desc"
 
 	date = { day = 5 month = august year = 1941 }
 	offset = 3
@@ -14078,7 +14071,7 @@ event = {
 	random = no
 	country = MEN
 	name = "Integration of local governments"
-	desc = ""
+	desc = "EVT_1400007529_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -14122,7 +14115,7 @@ event = {
 	random = no
 	country = MEN
 	name = "Securing Outer Mongolia"
-	desc = ""
+	desc = "EVT_1400007530_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -14258,8 +14251,8 @@ event = {
 		}
 	}
 
-	name = "North China's collaborators"
-	desc = ""
+	name = "Collaborators in North China"
+	desc = "EVT_1400007532_desc"
 	style = 2
 	picture = "Japan_Occupation"
 
@@ -14291,7 +14284,7 @@ event = {
 	country = UCS
 
 	name = "Establish of collaboration government"
-	desc = ""
+	desc = "EVT_1400007533_desc"
 	style = 2
 	picture = "Japan_Occupation"
 
@@ -14402,7 +14395,7 @@ event = {
 	country = U87
 
 	name = "Establish of collaboration government"
-	desc = ""
+	desc = "EVT_1400007535_DESC"
 	style = 2
 	picture = "ccip_wjw"
 
@@ -14441,7 +14434,7 @@ event = {
 	style = 2
 
 	name = "Discussion of the National Assembly"
-	desc = ""
+	desc = "EVT_1400007536_DESC"
 	picture = "ccip_gmd"
 
 	trigger = { 
@@ -14484,7 +14477,7 @@ event = {
 	country = U87
 
 	name = "Holding the National Assembly "
-	desc = ""
+	desc = "EVT_1400007537_DESC"
 	style = 2
 	picture = "ccip_mus"
 
@@ -14500,7 +14493,7 @@ event = {
 	random = no
 	country = U87
 	name = "Unification National Assembly"
-	desc = ""
+	desc = "EVT_1400007538_DESC"
 	style = 2
 	picture = "ccip_mus"
 
@@ -14540,7 +14533,7 @@ event = {
 	random = no
 	country = U87
 	name = "Fate of the Kuomintang remnants"
-	desc = ""
+	desc = "EVT_1400007539_DESC"
 	style = 2
 	picture = "ccip_gmd"
 
@@ -14578,7 +14571,7 @@ event = {
 	random = no
 	country = U87
 	name = "Constitutional Discussion"
-	desc = ""
+	desc = "EVT_1400007540_DESC"
 	style = 2
 	picture = "China_National Assembly"
 
@@ -14616,7 +14609,7 @@ event = {
 	random = no
 	country = U87
 	name = "Constituent National Assembly"
-	desc = ""
+	desc = "EVT_1400007541_DESC"
 	style = 2
 	picture = "ccip_gmd"
 
@@ -14647,7 +14640,7 @@ event = {
 	style = 2
 
 	name = "Limits of Sovereignty"
-	desc = ""
+	desc = "EVT_1400007542_DESC"
 	picture = "ccip_gmd"
 
 	action = {
@@ -14705,7 +14698,7 @@ event = {
 	style = 2
 
 	name = "Government Integration"
-	desc = ""
+	desc = "EVT_1400007543_DESC"
 	picture = "ccip_mukden"
 
 	action = {
@@ -14725,7 +14718,7 @@ event = {
 	country = U87
 
 	name = "New National government Proclaimed"
-	desc = ""
+	desc = "EVT_1400007544_DESC"
 	style = 2
 	picture = "ccip_mus"
 
@@ -14744,7 +14737,7 @@ event = {
 	country = JAP
 
 	name = "Negotiations with Wang Jingwei"
-	desc = ""
+	desc = "EVT_1400007545_DESC"
 	style = 2
 	picture = "ccip_gmd"
 
@@ -14772,7 +14765,7 @@ event = {
 	random = no
 	country = U87
 	name = "National Congress of the Kuomintang"
-	desc = ""
+	desc = "EVT_1400007546_DESC"
 	style = 2
 	picture = "ccip_mus"
 
@@ -14803,7 +14796,7 @@ event = {
 	random = no
 	country = U87
 	name = "Return of Concessions"
-	desc = ""
+	desc = "EVT_1400007547_DESC"
 	style = 2
 	picture = "Shanghai2"
 
@@ -14842,7 +14835,7 @@ event = {
 		}
 	
 	name = "Fate of Democratic Opposition Parties" #China Democratic League, China Democratic Socialist Party, Young China Party, Liberalist etc... 
-	desc = ""
+	desc = "EVT_1400007548_DESC"
 	style = 2
 	picture = "China_Democratic_League"
 
@@ -14862,6 +14855,24 @@ event = {
 		command = { type = domestic which = freedom value = -1 }
 	}
 }
+
+event = {
+	id = 1400007549
+	random = no
+	country = MAN
+	style = 2
+
+	name = "Completion of Fengman Dam"
+	desc = "EVT_1400007521_desc"
+	picture = "invest_infrastructures"
+
+     action_a = {
+         name = "Hao"
+		command = { type = add_prov_resource which = 1207 value = 10 where = energy }
+		command = { type = construct which = ic where = 1207 value = 1 }
+     }
+ }
+
 
 event = {
 	id = 1400007550
@@ -14931,7 +14942,7 @@ event = {
 	date = { day = 17 month = april year = 1948 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009001_desc"
 	picture = "minister_died"
 
 	action = {
@@ -14955,7 +14966,7 @@ event = {
 	date = { day = 3 month = november year = 1950 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009002_desc"
 	picture = "news_paper"
 
 	action = {
@@ -14980,7 +14991,7 @@ event = {
 	date = { day = 4 month = february year = 1943 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009003_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15005,7 +15016,7 @@ event = {
 	date = { day = 20 month = april year = 1948 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009004_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15030,7 +15041,7 @@ event = {
 	date = { day = 10 month = march year = 1951 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009005_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15055,7 +15066,7 @@ event = {
 	date = { day = 21 month = december year = 1937 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_103_DESC"
 	picture = "news_paper"
 
 	action = {
@@ -15081,7 +15092,7 @@ event = {
 	date = { day = 12 month = november year = 1946 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009007_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15106,7 +15117,7 @@ event = {
 	date = { day = 21 month = may year = 1945 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009008_desc"
 	picture = "minister_died"
 
 	action = {
@@ -15130,7 +15141,7 @@ event = {
 	date = { day = 24 month = november year = 1940 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009009_desc"
 	picture = "minister_died"
 
 	action = {
@@ -15153,7 +15164,7 @@ event = {
 	date = { day = 26 month = january year = 1957 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009010_desc"
 	picture = "minister_died"
 
 	action = {
@@ -15180,7 +15191,7 @@ event = {
 	date = { day = 12 month = june year = 1946 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009011_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15204,7 +15215,7 @@ event = {
 	date = { day = 12 month = march year = 1936 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_103_DESC"
 	picture = "news_paper"
 
 	action = {
@@ -15228,7 +15239,7 @@ event = {
 	date = { day = 7 month = october year = 1949 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009013_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15253,7 +15264,7 @@ event = {
 	date = { day = 7 month = march year = 1959 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009014_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15277,7 +15288,7 @@ event = {
 	date = { day = 28 month = january year = 1956 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_103_DESC"
 	picture = "news_paper"
 
 	action = {
@@ -15303,7 +15314,7 @@ event = {
 	date = { day = 15 month = august year = 1949 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009016_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15326,7 +15337,7 @@ event = {
 	date = { day = 28 month = august year = 1952 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009017_desc"
 	picture = "minister_died"
 
 	action = {
@@ -15352,7 +15363,7 @@ event = {
 	date = { day = 29 month = october year = 1949 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009018_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15379,7 +15390,7 @@ event = {
 	date = { day = 15 month = august year = 1949 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009016_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15404,7 +15415,7 @@ event = {
 	date = { day = 28 month = march year = 1938 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009077_desc"
 	picture = "minister_died"
 
 	action = {
@@ -15429,7 +15440,7 @@ event = {
 	date = { day = 1 month = november year = 1959 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_103_DESC"
 	picture = "minister_died"
 
 	action = {
@@ -15458,7 +15469,7 @@ event = {
 	date = { day = 20 month = February year = 1946 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009100_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15482,7 +15493,7 @@ event = {
 	date = { day = 5 month = November year = 1938 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_103_DESC"
 	picture = "news_paper"
 
 	action = {
@@ -15506,7 +15517,7 @@ event = {
 	date = { day = 21 month = May year = 1944 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009102_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15529,7 +15540,7 @@ event = {
 	date = { day = 26 month = August year = 1951 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009104_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15559,7 +15570,7 @@ event = {
 	date = { day = 11 month = November year = 1944 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009105_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15586,7 +15597,7 @@ event = {
 	date = { day = 24 month = November year = 1951 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_103_DESC"
 	picture = "news_paper"
 
 	action = {
@@ -15612,7 +15623,7 @@ event = {
 	date = { day = 26 month = October year = 1936 }
 
 	name = "One of our ministers has assassinated"
-	desc = ""
+	desc = "EVT_1400009107_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15632,13 +15643,13 @@ event = {
 	style = 2
 	
 	trigger = {
-	minister = 55023
+	minister = 55022
 	}
 
 	date = { day = 18 month = February year = 1937 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009108_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15662,7 +15673,7 @@ event = {
 	date = { day = 12 month = May year = 1936 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009109_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15690,7 +15701,7 @@ event = {
 	date = { day = 11 month = November year = 1944 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009111_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15722,7 +15733,7 @@ event = {
     deathdate = { day = 29 month = december year = 1963 }
 
 	name = "EVT_103_NAME"
-	desc = ""
+	desc = "EVT_1400009112_desc"
 	picture = "news_paper"
 
 	action = {
@@ -15740,7 +15751,7 @@ event = {
 	random = no
 	country = KOR
 	name = "EVT_103_NAME" #Yeo Un-hyong
-	desc = ""
+	desc = "EVT_1400009250_desc"
 	style = 2
 	picture = "news_paper"
 
@@ -15776,7 +15787,7 @@ event = {
 	tag = { USA ENG FRA CAN U01 U02 AST NZL }
 	save_date = yes
 	name = "Occupation of Germany"
-	desc = ""
+	desc = "EVT_1400010014_desc"
 	picture = "allied_occupation_of_germany"
 	style = 1
 
@@ -15818,7 +15829,7 @@ event = {
 	tag = { SOV }
 	save_date = yes
 	name = "Occupation of Germany"
-	desc = ""
+	desc = "EVT_1400010014_desc"
 	picture = "soviet_occupation_of_germany"
 	style = 1
 
@@ -15868,7 +15879,7 @@ event = {
 	tag = { USA ENG FRA CAN U01 U02 AST NZL }
 	save_date = yes
 	name = "Formation of zones of occupation"
-	desc = ""
+	desc = "EVT_1400010018_desc"
 	picture = "occupation_zones_in_germany"
 	style = 1
 
@@ -15951,7 +15962,7 @@ event = {
 	tag = { SOV }
 	save_date = yes
 	name = "Formation of zones of occupation"
-	desc = ""
+	desc = "EVT_1400010019_desc"
 	picture = "occupation_zones_in_germany"
 	style = 1
 
@@ -16021,6 +16032,10 @@ event = {
 event = {
 	id = 1400010016
 	country = U24
+	name = "Formation of zones of occupation"
+	desc = "EVT_1400010019_desc"
+	picture = "occupation_zones_in_germany"
+	style = 1
 
 	action = {
 		name = "OK"
@@ -16033,6 +16048,10 @@ event = {
 event = {
 	id = 1400010017
 	country = U25
+	name = "Formation of zones of occupation"
+	desc = "EVT_1400010019_desc"
+	picture = "occupation_zones_in_germany"
+	style = 1
 
 	action = {
 		name = "OK"
@@ -16045,7 +16064,7 @@ event = {
 	save_date = yes
 	tag = { CAN AST NZL U01 FRA USA ENG }
 	name = "End of the European front"
-	desc = ""
+	desc = "EVT_1400010021_desc"
 	picture = allied_liberation_of_europe
 	style = 1
 
@@ -16411,7 +16430,7 @@ event = {
 	tag = { SOV }
 	save_date = yes
 	name = "End of the European front"
-	desc = ""
+	desc = "EVT_1400010022_desc"
 	picture = allied_liberation_of_europe
 	style = 1
 

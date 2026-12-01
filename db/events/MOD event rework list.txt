@@ -44,11 +44,11 @@
 # 1330110020 CXB 19th Army Defects
 # 1330110021 CYN 19th Army Defects
 
-# 2500036 JAP
-# 2500037 JAP
-# 2500038 JAP
-# 2500039 JAP
-# 2500040 JAP
+# 2500036 JAP #Hirota
+# 2500037 JAP #Hayashi
+# 2500038 JAP #Hiranuma
+# 2500039 JAP #tojo
+# 2500040 JAP #Koiso
 
 # 2012001  CHI  The Nanjing Massacre
 # 2012004  CHI/CHC  The Fading Sun
