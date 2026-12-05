@@ -151,7 +151,7 @@
 # 1400000102 CHI - Constitution Draft (1936) 
 # 1400000103 CHI - Constitutional Discussion (Political Consultative Assembly) 
 # 1400000104 CHI - Widespread Protests (1936) #Seven Gentlemen Incident(1936)
-# 1400000105 CHI - Fate of the Communist #
+# 1400000105 CHI - Fate of the Communist 
 # 1400000106 
 # 1400000107 
 # 1400000108 
@@ -388,7 +388,7 @@
 # 1400002048 JAP - Fate of Zaibatsu - Post-war and Kodoha path 
 # 1400002049 JAP - Direction of Fiscal policy (Takahashi Policy) 
 # 1400002050 JAP - Japanification of Foreign Subsidiaries 
-# 1400002051 JAP - Inflation Crisis #
+# 1400002051 JAP - 
 # 1400002052 JAP - Production Capacity Expansion Plan 
 # 1400002053 JAP - 
 # 1400002054 JAP - 
@@ -598,15 +598,44 @@
 # 1400006047 
 # 1400006048 
 # 1400006049 
+# 1400006050
+# 1400006051
+# 1400006052
+# 1400006053
+# 1400006054
+# 1400006055
+# 1400006056
+# 1400006057
+# 1400006058
+# 1400006059
+# 1400006060
+# 1400006061
+# 1400006062
+# 1400006063
+# 1400006064
+# 1400006065
+# 1400006066
+# 1400006067
+# 1400006068
+# 1400006069
+# 1400006070
+# 
+# 
+# 
+# 
+# 
+# 
+# 
+
 
 ### 1400006501 - 1400007000 : Indonesia and East Indies
 # 1400006501 U05 - Change of Colonial administration (1936) 
 # 1400006502 U05 - Change of Colonial administration (post-war) 
 # 1400006503 HOL - East Indies Civil Affairs Agreement #
 # 1400006504 USA - Agreement proposal # - Van Mook–MacArthur Civil Affairs Agreement
-# 1400006505 ENG AST - Agreement proposal # - Anglo–Dutch Civil Affairs Agreement
+# 1400006505 ENG AST NZL - Agreement proposal # - Anglo–Dutch Civil Affairs Agreement
 # 1400006506 U02 - Agreement proposal #
-# 1400006507 HOL - Restoration of East Indies Colonies #
+# 1400006507 HOL - Restoration of East Indies Administration #
 # 1400006508 U05 - Reconstruction Colonial government #
 # 1400006509 
 # 1400006510 
@@ -619,10 +648,30 @@
 # 1400006517 
 # 1400006518 
 # 1400006519 
+# 1400006520 
+# 1400006521 
+# 1400006522
+# 1400006523
+# 1400006524
+# 1400006525
+# 1400006526
+# 1400006527
+# 1400006528
+# 1400006529
+# 1400006530
+# 1400006531
+# 1400006532
+# 1400006533
+# 1400006534
+# 1400006535
+# 1400006536
 # 
 # 
 # 
 # 
+# 
+# 
+
 
 ### 1400007001 - 1400007100 : Tibet
 # 1400007001 CHI - Tibet's Autonomous Demands 

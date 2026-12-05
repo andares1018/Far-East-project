@@ -3048,8 +3048,8 @@ event = {
 		ai_chance = 34
 		name = "Keep an eye on their activities"
 		command = { type = dissent value = 2 }
-		command = { type = domestic which = freedom value = -1 }
-		command = { type = local_setflag which = constitutionalism_support when = 1 value = -1 }
+		command = { type = domestic which = freedom value = -2 }
+		command = { type = local_setflag which = constitutionalism_support when = 1 value = -2 }
 	}
 }
 
@@ -3084,10 +3084,14 @@ event = {
 
 	action = {
 		ai_chance = 55
-		name = "They are also member"
+		name = "They are also members"
 		command = { type = dissent value = -1 }
 		command = { type = local_setflag which = constitutionalism_support when = 1 value = 1 }
 		command = { type = domestic which = freedom value = 1 }
+		command = { type = event which = 1400000105 where = CHI when = 49 }
+		command = { trigger = { NOT = { minister = 55096 } } type = wakeminister which = 55096 }
+		command = { trigger = { NOT = { minister = 55097 } } type = wakeminister which = 55097 }
+		command = { trigger = { NOT = { minister = 55100 } } type = wakeminister which = 55100 }
 	}
 	action = {
 		ai_chance = 45
@@ -3095,6 +3099,10 @@ event = {
 		command = { type = dissent value = 2 }
 		command = { type = domestic which = freedom value = -1 }
 		command = { type = local_setflag which = constitutionalism_support when = 1 value = -1 }
+		command = { type = sleepminister which = 55161 }
+		command = { type = sleepminister which = 55105 }
+		command = { type = sleepminister which = 55106 }
+		command = { type = sleepminister which = 55107 }
 	}
 }
 
@@ -3290,6 +3298,33 @@ event = {
 		ai_chance = 100
 		command = { type = dissent value = 2.5 }	
 		command = { type = domestic which = freedom value = -1 }
+	}
+}
+
+event = {
+	id = 1400000105
+	random = no
+	country = CHI
+
+	name = "Fate of the Communist"
+	desc = "EVT_1400000105_desc"
+	style = 2
+	picture = "ccip_craf"
+
+	action = {
+		ai_chance = 67
+		name = "Only parties loyal to the Three Principles of the People"
+		command = { type = domestic which = freedom value = -2 }
+		command = { type = dissent value = 5 }	
+		command = { type = local_setflag which = constitutionalism_support when = 1 value = -2 }
+	}
+	action = {
+		ai_chance = 33
+		name = "The time for such quarrels is past. Admit every party"
+		command = { type = domestic which = freedom value = 1 }
+		command = { type = dissent value = 2.5 }	
+		command = { type = local_setflag which = constitutionalism_support when = 1 value = -1 }
+		command = { type = wakeminister which = 55383 }
 	}
 }
 
